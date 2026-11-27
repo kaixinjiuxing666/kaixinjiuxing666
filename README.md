@@ -8,7 +8,7 @@
 
 [![Resume](https://img.shields.io/badge/Resume-kaixinjiuxing666.github.io-1B365D?style=flat-square)](https://kaixinjiuxing666.github.io)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-14508C?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=B7Wsoq0AAAAJ)
-[![Email](https://img.shields.io/badge/Email-xsheng3589%40gmail.com-3D3D3A?style=flat-square&logo=gmail&logoColor=white)](mailto:xsheng3589@gmail.com)
+[![Email](https://img.shields.io/badge/Email-xsheng3589%40gmail.com-1E88A8?style=flat-square&logo=gmail&logoColor=white)](mailto:xsheng3589@gmail.com)
 
 </div>
 
@@ -40,7 +40,7 @@ Ph.D. going **All-in AI**, deeply curious about how complex systems work across 
 - **Multi-scale Feature Refinement via Perspective Scaling and Adaptive Regularization for Text-based Person Search** — *EAAI 2025* · [PDF](https://kaixinjiuxing666.github.io/papers/eaai-2025-multi-scale-feature-refinement.pdf)
 - **Full-view Salient Feature Mining and Alignment for Text-based Person Search** — *ESWA 2024* · [PDF](https://kaixinjiuxing666.github.io/papers/eswa-2024-full-view-salient-feature.pdf)
 - **Sparse High-Level Attention Networks for Person Re-Identification** — *IEEE ICTAI 2019* · [PDF](https://kaixinjiuxing666.github.io/papers/ictai-2019-sparse-high-level-attention.pdf)
-- Full list (10 papers · 2 patents) on [Google Scholar](https://scholar.google.com/citations?hl=en&user=B7Wsoq0AAAAJ).
+- Full list (10 papers) on [Google Scholar](https://scholar.google.com/citations?hl=en&user=B7Wsoq0AAAAJ).
 
 ---
 
