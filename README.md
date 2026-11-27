@@ -2,7 +2,7 @@
 
 # Thales
 
-**Ph.D. · All-in AI · Agents, Systems & Quant**
+**Ph.D. · All-in AI · Agents & Quant**
 
 *Curious about everything — from first principles to cross-domain building.*
 
